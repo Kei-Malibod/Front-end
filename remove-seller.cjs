@@ -1,0 +1,1 @@
+﻿const fs=require('fs');const p='src/pages/RoleDashboardPage.jsx';let s=fs.readFileSync(p,'utf8');const a=s.indexOf('function SellerPanel()');const b=s.indexOf('function CustomerPanel()');if(a>=0&&b>a)s=s.slice(0,a)+s.slice(b);fs.writeFileSync(p,s)
